@@ -94,7 +94,7 @@ function NavItem({ item, isActive, onClick }) {
       )}
     >
       <item.icon className={cn('h-4 w-4 flex-shrink-0', isActive ? 'text-white' : 'opacity-70 group-hover:opacity-100')} />
-      <span className="flex-1 truncate">{item.name}</span>
+      <span className="flex-1 truncate">{item.page === 'Dashboard' ? 'Dashboard test' : item.name}</span>
       {isActive && <ChevronRight className="h-3.5 w-3.5 opacity-70" />}
     </Link>
   );
